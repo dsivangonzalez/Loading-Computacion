@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Título de mi Página</title>
+    </head>
+<body>
+
+    <header>
+        <h1>Mi Sitio Web</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Servicios</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Bienvenido</h2>
+            <p>Este es el contenido principal de tu nueva página.</p>
+        </section>
+
+        <article>
+            <h3>Entrada del Blog</h3>
+            <p>Aquí puedes poner noticias o artículos interesantes.</p>
+        </article>
+    </main>
+
+    <aside>
+        <h4>Barra lateral</h4>
+        <p>Publicidad o enlaces adicionales.</p>
+    </aside>
+
+    <footer>
+        <p>&copy; 2026 Mi Marca - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
